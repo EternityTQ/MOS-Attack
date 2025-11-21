@@ -1,0 +1,31 @@
+# APGD with CrossEntropy Loss (LossIdx0) and n_restarts=1
+# Use --model_id to override the model
+
+# Dataset settings
+dataset: "imagenet"
+batch_size: 20
+
+# Model settings (can be overridden by --model_id)
+model_id: "Salman2020Do_R18"
+model_threat_model: "Linf"
+
+# Attack settings
+use_atk: "SetAPGD"
+atk_type: "Linf"
+atk_eps: 0.015686275 # 4/255
+atk_steps: 50
+n_restarts: 1
+
+# Loss function settings
+loss_num: 8
+K: 1
+
+# APGD specific
+apgd_loss_idx: 0
+
+# Logging
+setpgd_loss_log: True
+results_dir: "results"
+
+# Hardware
+use_cuda: True

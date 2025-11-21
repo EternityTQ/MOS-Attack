@@ -1,0 +1,31 @@
+# APGD with CrossEntropy Loss (LossIdx0) and n_restarts=1
+# Use --model_id to override the model
+
+# Dataset settings
+dataset: "cifar10"
+batch_size: 20
+
+# Model settings (can be overridden by --model_id)
+model_id: "Rade2021Helper_R18_extra"
+model_threat_model: "Linf"
+
+# Attack settings
+use_atk: "APGD"
+atk_type: "Linf"
+atk_eps: 0.031372549 # 8/255
+atk_steps: 50
+n_restarts: 1
+
+# Loss function settings
+loss_num: 8
+K: 5
+
+# APGD specific
+apgd_loss_idx: 0
+
+# Logging
+setpgd_loss_log: False
+results_dir: "results"
+
+# Hardware
+use_cuda: True

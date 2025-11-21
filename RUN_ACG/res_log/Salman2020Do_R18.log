@@ -1,0 +1,86 @@
+nohup: ignoring input
+idx = 0
+Adversarial Attack start at [Tue Jan 28 11:53:05 2025]
+
+ [ASR]: 217/300
+Adversarial Attack end at [Tue Jan 28 11:53:42 2025]
+idx = 1
+Adversarial Attack start at [Tue Jan 28 11:53:42 2025]
+
+ [ASR]: 215/300
+Adversarial Attack end at [Tue Jan 28 11:54:20 2025]
+idx = 2
+Adversarial Attack start at [Tue Jan 28 11:54:20 2025]
+
+ [ASR]: 212/300
+Adversarial Attack end at [Tue Jan 28 11:54:58 2025]
+idx = 3
+Adversarial Attack start at [Tue Jan 28 11:54:59 2025]
+
+ [ASR]: 240/300
+Adversarial Attack end at [Tue Jan 28 11:55:29 2025]
+idx = 4
+Adversarial Attack start at [Tue Jan 28 11:55:29 2025]
+
+ [ASR]: 221/300
+Adversarial Attack end at [Tue Jan 28 11:56:04 2025]
+idx = 5
+Adversarial Attack start at [Tue Jan 28 11:56:05 2025]
+
+ [ASR]: 223/300
+Adversarial Attack end at [Tue Jan 28 11:56:38 2025]
+idx = 6
+Adversarial Attack start at [Tue Jan 28 11:56:39 2025]
+
+ [ASR]: 219/300
+Adversarial Attack end at [Tue Jan 28 11:57:14 2025]
+idx = 7
+Adversarial Attack start at [Tue Jan 28 11:57:14 2025]
+
+ [ASR]: 231/300
+Adversarial Attack end at [Tue Jan 28 11:57:46 2025]
+idx = 8
+Adversarial Attack start at [Tue Jan 28 11:57:47 2025]
+
+ [ASR]: 233/300
+Adversarial Attack end at [Tue Jan 28 11:58:18 2025]
+idx = 9
+Adversarial Attack start at [Tue Jan 28 11:58:19 2025]
+
+ [ASR]: 212/300
+Adversarial Attack end at [Tue Jan 28 11:58:57 2025]
+idx = 10
+Adversarial Attack start at [Tue Jan 28 11:58:58 2025]
+
+ [ASR]: 225/300
+Adversarial Attack end at [Tue Jan 28 11:59:32 2025]
+idx = 11
+Adversarial Attack start at [Tue Jan 28 11:59:32 2025]
+
+ [ASR]: 217/300
+Adversarial Attack end at [Tue Jan 28 12:00:09 2025]
+idx = 12
+Adversarial Attack start at [Tue Jan 28 12:00:09 2025]
+
+ [ASR]: 205/300
+Adversarial Attack end at [Tue Jan 28 12:00:49 2025]
+idx = 13
+Adversarial Attack start at [Tue Jan 28 12:00:50 2025]
+
+ [ASR]: 212/300
+Adversarial Attack end at [Tue Jan 28 12:01:28 2025]
+idx = 14
+Adversarial Attack start at [Tue Jan 28 12:01:28 2025]
+
+ [ASR]: 202/300
+Adversarial Attack end at [Tue Jan 28 12:02:10 2025]
+idx = 15
+Adversarial Attack start at [Tue Jan 28 12:02:11 2025]
+
+ [ASR]: 219/300
+Adversarial Attack end at [Tue Jan 28 12:02:47 2025]
+idx = 16
+Adversarial Attack start at [Tue Jan 28 12:02:48 2025]
+
+ [ASR]: 144/200
+Adversarial Attack end at [Tue Jan 28 12:03:13 2025]

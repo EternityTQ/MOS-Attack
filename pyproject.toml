@@ -1,0 +1,28 @@
+[project]
+name = "code"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "torchvision",
+    "robustbench",
+    "attrdict3",
+    "colorlog",
+    "gitpython",
+    "cython",
+    "numpy",
+    "matplotlib",
+]
+
+[tool.uv.sources]
+robustbench = { git = "https://github.com/RobustBench/robustbench.git" }
+torch = { index = "pytorch-cu128" }
+torchvision = { index = "pytorch-cu128" }
+
+
+[[tool.uv.index]]
+name = "pytorch-cu128"
+url = "https://download.pytorch.org/whl/cu128"
+explicit = true
